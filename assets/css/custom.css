@@ -1,0 +1,208 @@
+.about_section {
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+.about_section .row {
+  align-items: center;
+  background-color: white;
+}
+.about_section .row .col__detailArticle1 {
+  border-right: 1px solid rgba(0, 0, 214, 0.2);
+  display: inline-flex;
+}
+.about_section .row .col__detailArticle2 {
+  border-right: 1px solid rgba(0, 0, 214, 0.2);
+  display: inline-flex;
+}
+.about_section .row .col__detailArticle2__image img {
+  padding-top: 6px;
+}
+.about_section .row .col__detailArticle3 {
+  display: inline-flex;
+}
+.about_section .row .col__detailArticle3__image img {
+  padding-top: 6px;
+}
+.about_section .row__detailWebsite {
+  border: thin solid rgba(0, 0, 214, 0.205);
+  border-radius: 10px;
+  width: -moz-fit-content;
+  width: fit-content;
+  margin-bottom: 50px;
+  margin-left: 20px;
+  box-shadow: 12px 12px 2px 1px rgba(0, 0, 214, 0.205);
+  z-index: 1;
+  margin: auto;
+}
+.about_section .detail-box p {
+  margin-top: 20px;
+}
+.about_section .detail-box a {
+  display: inline-block;
+  padding: 7px 25px;
+  background-color: #252525;
+  color: #ffffff;
+  transition: all 0.3s;
+  border: 1px solid transparent;
+  border-radius: 20px;
+  margin-top: 35px;
+}
+.about_section .detail-box a:hover {
+  background-color: transparent;
+  border-color: #252525;
+  color: #252525;
+}
+.about_section .img-box img {
+  width: 100%;
+}
+
+.category_section h2 {
+  padding-left: 3px;
+}
+.category_section .container > .row1 {
+  align-items: center;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding-left: 3px;
+  padding-right: 3px;
+}
+.category_section .container > .row1 .row1__CategoryArticle {
+  border-radius: 100%;
+  border: 1px solid;
+  background: rgb(255, 10, 10);
+  background: linear-gradient(0deg, rgb(255, 10, 10) 0%, rgb(255, 199, 80) 100%);
+  width: 80px;
+  height: 80px;
+  transition: transform 0.5s;
+}
+.category_section .container > .row1 .row1__CategoryArticle > div {
+  display: none;
+}
+.category_section .container > .row1 .row1__CategoryArticle:hover {
+  transform: scale(1.5);
+}
+.category_section .container > .row1 .row1__CategoryArticle:hover div {
+  display: inline;
+}
+.category_section .container > .row1 .row1__CategoryArticle > img {
+  height: 60px;
+  width: 60px;
+  margin: 9px;
+}
+.category_section .container .row1_flexItems {
+  display: flex;
+  overflow: scroll;
+}
+
+.div__centerPage {
+  position: absolute;
+  margin: 150px;
+}
+
+.responsive__image {
+  width: auto;
+  height: auto;
+}
+
+.row__alignCenter {
+  border: 1px solid black;
+  margin-bottom: 9px;
+}
+.row__alignCenter a {
+  color: #FFAB1A;
+}
+
+.line_products {
+  border: 1px solid black;
+}
+.line_products div {
+  padding: auto;
+}
+
+.shopping-cart .cart-header {
+  padding: 10px;
+}
+.shopping-cart .cart-header h4 {
+  font-size: 18px;
+  margin-bottom: 0px;
+}
+.shopping-cart .cart-item {
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
+  margin-top: 2px;
+  margin: 52px;
+  background-color: #fff;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.08);
+  padding: 10px 10px;
+  margin-top: 10px;
+}
+.shopping-cart .cart-item a {
+  text-decoration: none;
+}
+.shopping-cart .cart-item .product-name {
+  font-size: 16px;
+  font-weight: 600;
+  width: 100%;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  cursor: pointer;
+}
+.shopping-cart .cart-item .price {
+  font-size: 16px;
+  font-weight: 600;
+  padding: 4px 2px;
+}
+.shopping-cart .btn1 {
+  border: 1px solid;
+  margin-right: 3px;
+  border-radius: 0px;
+  font-size: 10px;
+}
+.shopping-cart .btn1:hover {
+  background-color: #2874f0;
+  color: #fff;
+}
+.shopping-cart .input-quantity {
+  border: 1px solid #000;
+  margin-right: 3px;
+  font-size: 12px;
+  width: 10px;
+  outline: none;
+  text-align: center;
+}
+
+input {
+  width: 10px;
+}
+
+b {
+  font-weight: 800;
+}
+
+.None_DisplayArticle {
+  display: none;
+}
+.None_DisplayArticle input {
+  display: none;
+}
+
+.disabled {
+  pointer-events: none;
+  opacity: 0.5;
+  background: #CCC;
+}
+
+.getnone {
+  display: none;
+}
+
+#map {
+  height: 41rem;
+}
+
+.larginWidth {
+  width: 41rem;
+}/*# sourceMappingURL=custom.css.map */
